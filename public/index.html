@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect | College Event Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Campus<span>Connect</span></a>
+    <div id="nav-user" class="nav-user"></div>
+  </header>
+
+  <main class="container">
+    <section id="auth-view" class="auth-layout">
+      <div class="hero">
+        <p class="eyebrow">YOUR CAMPUS. ONE COMMUNITY.</p>
+        <h1>Connect. Participate.<br><span>Make it memorable.</span></h1>
+        <p>Discover college events, register for activities and stay connected with your campus community.</p>
+      </div>
+
+      <div class="panel auth-panel">
+        <div class="tabs">
+          <button id="show-login" class="tab active" type="button">Login</button>
+          <button id="show-register" class="tab" type="button">Sign Up</button>
+        </div>
+        <form id="login-form">
+          <h2>Welcome back</h2>
+          <label>Email<input id="login-email" type="email" required placeholder="you@example.com"></label>
+          <label>Password<input id="login-password" type="password" required placeholder="Your password"></label>
+          <button class="primary full" type="submit">Login</button>
+        </form>
+        <form id="register-form" class="hidden">
+          <h2>Create student account</h2>
+          <label>Full name<input id="register-name" required placeholder="Your name"></label>
+          <label>Email<input id="register-email" type="email" required placeholder="you@example.com"></label>
+          <label>Password<input id="register-password" type="password" minlength="6" required placeholder="At least 6 characters"></label>
+          <button class="primary full" type="submit">Create Account</button>
+        </form>
+        <p id="auth-message" class="message"></p>
+      </div>
+    </section>
+
+    <section id="dashboard-view" class="hidden">
+      <div class="welcome-row">
+        <div>
+          <p class="eyebrow">CAMPUS EVENT PORTAL</p>
+          <h1 id="welcome-title">Dashboard</h1>
+          <p id="welcome-subtitle" class="muted"></p>
+        </div>
+        <span id="role-pill" class="role-pill"></span>
+      </div>
+
+      <section id="admin-panel" class="panel hidden">
+        <h2>Create a new event</h2>
+        <form id="event-form" class="event-form">
+          <label>Event title<input id="event-title" required placeholder="e.g. Tech Fest 2026"></label>
+          <label>Description<textarea id="event-description" rows="3" placeholder="Tell students about this event"></textarea></label>
+          <div class="form-row">
+            <label>Date<input id="event-date" type="date" required></label>
+            <label>Venue<input id="event-venue" required placeholder="e.g. Main Auditorium"></label>
+          </div>
+          <button class="primary" type="submit">Create Event</button>
+        </form>
+        <p id="event-message" class="message"></p>
+      </section>
+
+      <div class="section-heading">
+        <div><h2>Upcoming Events</h2><p class="muted">Explore what's happening on campus.</p></div>
+      </div>
+      <div id="events-list" class="events-grid"></div>
+
+      <section id="admin-registrations-panel" class="panel hidden">
+        <h2>Student registrations</h2>
+        <div id="registrations-list" class="registrations-list"></div>
+      </section>
+
+      <section id="my-registrations-panel" class="panel hidden">
+        <h2>My registrations</h2>
+        <div id="my-registrations-list" class="registrations-list"></div>
+      </section>
+      <p id="dashboard-message" class="message"></p>
+    </section>
+  </main>
+
+  <footer>CampusConnect · College Event Management System</footer>
+  <script src="app.js"></script>
+</body>
+</html>
