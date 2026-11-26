@@ -8,7 +8,7 @@
 5. Copy `.env.example` to a new file named `.env`.
 6. Put your MongoDB Atlas URI, a long random JWT secret, and your admin email/password in `.env`.
 7. Run `npm run dev`.
-8. Open http://localhost:5000
+8. Open https://campusconnect-e8t5.onrender.com/
 
 ## Important admin behavior
 On every successful database startup, the app upserts the configured `ADMIN_EMAIL` as an admin and updates its password to the configured `ADMIN_PASSWORD`. This fixes the case where that email was previously registered as a student. Use the exact values from `.env` to log in as admin.
